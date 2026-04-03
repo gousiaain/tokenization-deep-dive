@@ -19,11 +19,11 @@ This project compares how two of the most popular language models — **BERT** a
 
 ## Key Features
 
-- 🔍 **Side-by-side tokenization** — compare BERT and GPT2 on the same sentences
-- 🧠 **Typo analysis** — see exactly how models handle misspelled words
-- 📊 **Token count comparison** — understand which model is more efficient
-- 🔤 **Subword breakdown** — visualise how unknown words get split into pieces
-- 💡 **Real insights** — understand why tokenization matters for model performance
+-  **Side-by-side tokenization** — compare BERT and GPT2 on the same sentences
+- **Typo analysis** — see exactly how models handle misspelled words
+- **Token count comparison** — understand which model is more efficient
+- **Subword breakdown** — visualise how unknown words get split into pieces
+- **Real insights** — understand why tokenization matters for model performance
 
 ---
 
@@ -46,9 +46,13 @@ python tokenization.py
 
 ## Example Output
 Text: ehat do you want?
+
 BERT tokens: ['eh', '##at', 'do', 'you', 'want', '?']
+
 GPT2 tokens: ['e', 'hat', 'Ġdo', 'Ġyou', 'Ġwant', '?']
+
 BERT count: 6 | GPT2 count: 6
+
 Neither model recognises "ehat" as a word — it gets split into subword pieces, showing how typos affect tokenization!
 
 ---
