@@ -65,14 +65,6 @@ Neither model recognises "ehat" as a word — it gets split into subword pieces,
 - The difference between BPE (GPT2) and WordPiece (BERT) tokenization
 - Why spell checking before tokenization matters in real applications
 
----
-
-## Repo Structure
-tokenization-deep-dive/
-├── tokenization.py      # Main comparison script
-└── README.md            # Project documentation
----
-
 ## Roadmap
 
 - [x] Compare BERT vs GPT2 tokenization
